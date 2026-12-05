@@ -1,0 +1,28 @@
+{
+  "slug": "asaas-tax-retainer-split-settlement-engine",
+  "name": "Asaas Tax-Retainer & Split-Settlement Engine",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • B2B SaaS Tax Compliance",
+  "pitch_summary": "Automates the calculation and withholding of federal taxes (ISS, IRRF, CSLL, PIS, COFINS) on split-payment settlements, ensuring net-payouts are compliant with Brazilian tax law before funds hit the sub-account.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_withholding_tax_liability",
+    "execute_compliant_split_settlement",
+    "generate_tax_provision_report"
+  ],
+  "sample_payload": {
+    "gross_transaction_value": 5000.0,
+    "tax_regime": "lucro_presumido",
+    "iss_rate": 0.05,
+    "withholding_enabled": true,
+    "split_percentage": 0.85,
+    "apply_mdr_deduction": true
+  },
+  "scopes": [
+    "payments_write",
+    "transfers_write",
+    "financial_reports_read",
+    "webhooks_manage"
+  ],
+  "payment_url": "https://buy.stripe.com/3cIdRbeEx5u25C4eMz9MZ3l"
+}
